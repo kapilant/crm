@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CRM</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="CRM">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0f4d44">
+<meta name="robots" content="noindex">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="apple-touch-icon.png">
+<style>
+  html, body { margin: 0; height: 100%; background: linear-gradient(180deg, #0f4d44, #082a26); color: #e7f0ed; font: 16px/1.5 -apple-system, system-ui, sans-serif; }
+  main { min-height: 100%; display: grid; place-items: center; text-align: center; padding: 24px; box-sizing: border-box; }
+  img { width: 96px; height: 96px; border-radius: 22px; }
+  a { display: inline-block; margin-top: 18px; padding: 12px 22px; border-radius: 12px; background: #f2b45a; color: #2a1a06; font-weight: 700; text-decoration: none; }
+  p { max-width: 320px; color: #c9d8d4; }
+</style>
+</head>
+<body>
+<main><div>
+  <img src="apple-touch-icon.png" alt="">
+  <h1 style="font-size:22px;margin:14px 0 0">Climate Finance CRM</h1>
+  <p id="hint">In Safari, tap Share, then Add to Home Screen. Keep "Open as Web App" on.</p>
+  <a id="go" href="https://claude.ai/artifact/U3jJh8GE9DKiyktnxm4PXL">Open CRM</a>
+</div></main>
+<script>
+  // From the Home Screen icon, go straight to the CRM.
+  if (window.navigator.standalone || matchMedia("(display-mode: standalone)").matches) {
+    document.getElementById("hint").textContent = "Opening your CRM…";
+    location.replace(document.getElementById("go").href);
+  }
+</script>
+</body>
+</html>
